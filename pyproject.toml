@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "figstyle"
+version = "0.1.0"
+description = "House style for matplotlib figures (rules: ~/.claude/skills/figure-style/SKILL.md)"
+requires-python = ">=3.9"
+dependencies = ["matplotlib>=3.6"]
+
+[tool.setuptools]
+packages = ["figstyle"]
+
+[tool.setuptools.package-data]
+figstyle = ["*.mplstyle", "fonts/*"]

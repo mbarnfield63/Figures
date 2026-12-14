@@ -1,0 +1,4 @@
+# Track everything in the figstyle package (fonts, styles, license)
+!*
+__pycache__/
+*.egg-info/

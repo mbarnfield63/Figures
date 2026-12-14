@@ -1,0 +1,33 @@
+# figstyle talk preset: thesis_params from Isotopologue Extrapolation as a starting point.
+# Each talk may change it. Rules: ~/.claude/skills/figure-style/SKILL.md
+
+font.family:        sans-serif
+font.sans-serif:    Roboto, Open Sans, Helvetica, DejaVu Sans
+font.size:          14
+legend.title_fontsize: 14
+
+mathtext.fontset:   custom
+mathtext.rm:        Roboto
+mathtext.sf:        Roboto
+mathtext.it:        Roboto:italic
+mathtext.bf:        Roboto:bold
+mathtext.fallback:  stixsans
+
+lines.linewidth:    2
+axes.prop_cycle:    cycler('color', ['E69F00', '56B4E9', '009E73', 'F0E442', '0072B2', 'D55E00', 'CC79A7'])
+
+xtick.direction:    in
+ytick.direction:    in
+xtick.top:          True
+ytick.right:        True
+xtick.minor.visible: True
+ytick.minor.visible: True
+xtick.major.pad:    5
+
+legend.frameon:     False
+legend.labelspacing: 0.3
+legend.borderpad:   0.5
+
+savefig.dpi:        300
+savefig.bbox:       standard   # keep the exact print width; the tight layout engine fits everything
+pdf.fonttype:       42
